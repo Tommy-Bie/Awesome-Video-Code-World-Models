@@ -19,8 +19,8 @@ A curated collection of **Code World Models for video generation, interactive ga
   - [5.1 Direct code rendering](#direct-code-rendering)
   - [5.2 Simulation-conditioned video generation](#simulation-conditioned-video-generation)
   - [5.3 Video-to-code reconstruction](#video-to-code-reconstruction)
-- [6. 🤝 Contributing](#contributing)
-- [7. 🔗 Related Awesome Lists](#related-awesome-lists)
+- [🤝 Contributing](#contributing)
+- [🔗 Related Awesome Lists](#related-awesome-lists)
 
 <a name="video-code-world-models"></a>
 
@@ -146,10 +146,10 @@ These benchmarks evaluate executable visual scenes, their rendered videos or bot
 
 ## 4. 🗃️ Datasets and example packs
 
-| Resource | Time | Venue | Style | Page | Code | Model |
-|---|:---:|---|---|:---:|:---:|:---:|
-| [CodeVideoBench](https://huggingface.co/datasets/code-video-model/CodeVideoBench)<details><summary>Contents</summary>22 cases with Three.js scenes, proxy videos, references and prompts. Compare code-guided generation.</details> | 2026.10 | Report 2026 | Photorealistic, Stylized | [🌐](https://code-video-model.github.io/) | [<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="18" height="18" alt="GitHub"></picture>](https://github.com/code-video-model/CodeVideoModel) | - |
-| [CWM examples](https://huggingface.co/datasets/NTU-yiwen/code-world-model-inference-examples-40)<details><summary>Contents</summary><strong>CWM inference examples</strong><br>40 compact examples for the original CWM pipeline. Reproduce rendering runs.</details> | 2026.08 | arXiv 2026 | Photorealistic, Game | [🌐](https://buaacyw.github.io/cwm/) | [<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="18" height="18" alt="GitHub"></picture>](https://github.com/buaacyw/code-world-model) | - |
+| Resource | Paper/Report | Time | Venue | Style | Page | Code | Model |
+|---|---|:---:|---|---|:---:|:---:|:---:|
+| [CodeVideoBench](https://huggingface.co/datasets/code-video-model/CodeVideoBench)<details><summary>Contents</summary>22 cases with Three.js scenes, proxy videos, references and prompts. Compare code-guided generation.</details> | [Code Video Model](https://code-video-model.github.io/tech_report.pdf) | 2026.10 | Report 2026 | Photorealistic, Stylized | [🌐](https://code-video-model.github.io/) | [<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="18" height="18" alt="GitHub"></picture>](https://github.com/code-video-model/CodeVideoModel) | - |
+| [CWM examples](https://huggingface.co/datasets/NTU-yiwen/code-world-model-inference-examples-40)<details><summary>Contents</summary><strong>CWM inference examples</strong><br>40 compact examples for the original CWM pipeline. Reproduce rendering runs.</details> | [Code World Model](https://arxiv.org/abs/2608.25927) | 2026.08 | arXiv 2026 | Photorealistic, Game | [🌐](https://buaacyw.github.io/cwm/) | [<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="18" height="18" alt="GitHub"></picture>](https://github.com/buaacyw/code-world-model) | - |
 
 <a name="code-video-models"></a>
 
@@ -187,13 +187,13 @@ Here the deliverable is a clip or editable animation. A program can specify ever
 
 <a name="contributing"></a>
 
-## 6. 🤝 Contributing
+## 🤝 Contributing
 
 [Suggest a paper](https://github.com/Tommy-Bie/Awesome-Video-Code-World-Models/issues/new) or open a pull request. Include the paper, a link to representative outputs, and a sentence explaining what the program executes. Choose one primary section based on the main experiment and list secondary topics under **Also**.
 
 <a name="related-awesome-lists"></a>
 
-## 7. 🔗 Related Awesome Lists
+## 🔗 Related Awesome Lists
 
 - [pinglmlcv/Awesome-Code-World-Models](https://github.com/pinglmlcv/Awesome-Code-World-Models)
 - [FreedomIntelligence/Awesome-Code-World-Model](https://github.com/FreedomIntelligence/Awesome-Code-World-Model)
