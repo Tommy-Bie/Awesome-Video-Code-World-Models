@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" role="img">
+  <title>Project website</title>
+  <g stroke="#299ed6" stroke-width="1.65" fill="none">
+    <circle cx="12" cy="12" r="10.75" fill="#e3f6ff"/>
+    <ellipse cx="12" cy="12" rx="5.1" ry="10.75"/>
+    <path d="M1.25 12h21.5M3 6.5h18M3 17.5h18"/>
+  </g>
+</svg>
