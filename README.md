@@ -2,7 +2,17 @@
 
 ![A bridge transitions from wireframe to a photorealistic game world as its collapse prompts a courier to change route.](assets/cover.png)
 
+<div align="center">
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+[![Papers](https://img.shields.io/badge/papers-70-2f6db5.svg)](#content)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#contributing)
+
+</div>
+
 A curated collection of **Code World Models for video generation, interactive games, and generative worlds**.
+
+<a name="content"></a>
 
 ## 📑 Table of Contents
 
