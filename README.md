@@ -6,6 +6,8 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Papers](https://img.shields.io/badge/papers-70-0F766E.svg)](#content)
+[![Benchmarks](https://img.shields.io/badge/benchmarks-16-2563EB.svg)](#benchmarks)
+[![Datasets](https://img.shields.io/badge/datasets-13-7C3AED.svg)](#datasets-and-example-packs)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-C24124.svg)](#contributing)
 
 </div>
