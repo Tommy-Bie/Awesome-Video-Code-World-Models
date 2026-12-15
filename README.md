@@ -55,7 +55,7 @@ Select **Contribution** under a paper title to expand its summary. **Also** list
 
 **Venue** gives the conference or journal and year when confirmed. Otherwise, it lists the available preprint, report or project release. Benchmarks and datasets inherit the venue of their introducing paper.
 
-[Citation screening log](CITATION_AUDIT.md) · [OpenAlex citation index](https://api.openalex.org/works?filter=cites:W7204440733&per_page=200)
+[OpenAlex citation index](https://api.openalex.org/works?filter=cites:W7204440733&per_page=200)
 
 **Inclusion test.** What program runs, what does it produce, and how does that output change the generated frames? We include methods that execute scene or gameplay code to draw frames, or feed program outputs such as depth, semantic IDs, motion or camera poses into a video generator. An executed rule can also determine the next video instruction. Proxies may be computed in advance. **Engine proxy** marks methods that can consume these signals from an external simulator.
 
