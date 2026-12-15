@@ -5,8 +5,8 @@
 <div align="center">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-70-2f6db5.svg)](#content)
-[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-7b4fb3.svg)](#contributing)
+[![Papers](https://img.shields.io/badge/papers-70-0F766E.svg)](#content)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-C24124.svg)](#contributing)
 
 </div>
 
