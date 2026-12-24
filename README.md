@@ -5,7 +5,7 @@
 <div align="center">
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-[![Papers](https://img.shields.io/badge/papers-72-0F766E.svg)](#content)
+[![Papers](https://img.shields.io/badge/papers-73-0F766E.svg)](#content)
 [![Benchmarks](https://img.shields.io/badge/benchmarks-16-2563EB.svg)](#benchmarks)
 [![Datasets](https://img.shields.io/badge/datasets-13-7C3AED.svg)](#datasets-and-example-packs)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-C24124.svg)](#contributing)
@@ -264,6 +264,7 @@ Here the deliverable is a clip or editable animation. A program can specify ever
 
 | Paper | Time | Venue | Also | Style | Page | Code | Model |
 |---|:---:|---|---|---|:---:|:---:|:---:|
+| [Video Editing is a Coding Problem](https://arxiv.org/abs/2612.39604)<details><summary>Contribution</summary><strong>Video Editing is a Coding Problem: Editing Videos via 3D Scene Programs</strong><br>Agents reconstruct a source clip as a Blender program, edit it in Python and preview the changes. The edited 3D renders guide video synthesis, and the agent checks the result against the instruction.</details> | 2026.12 | ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-B31B1B.svg?style=flat-square) | Coding agent, proxy conditioning, verification | Photorealistic, Game | [<img src="assets/globe.svg" width="18" height="18" alt="Page">](https://nagara214.github.io/video-editing-as-coding/) | - | - |
 | [ProxyCam](https://arxiv.org/abs/2612.00794)<details><summary>Contribution</summary><strong>ProxyCam: Extreme-View Video Reshooting with Proxy Representation</strong><br>An agent approximates the source video with animated proxies. Rendering them along both camera paths guides synthesis of a new view.</details> | 2026.12 | ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-B31B1B.svg?style=flat-square) | Camera control, reshooting | Photorealistic | - | - | - |
 | [VideoCoS](https://arxiv.org/abs/2611.35375)<details><summary>Contribution</summary>Reconstructs a Blender scene from video. In the hybrid experiments, a rendered motion plan guides MiniMax-H3.</details> | 2026.11 | ![arXiv 2026](https://img.shields.io/badge/arXiv-2026-B31B1B.svg?style=flat-square) | Reconstruction, coding agent | CG, Photorealistic | [<img src="assets/globe.svg" width="18" height="18" alt="Page">](https://videocos.github.io/) | - | - |
 
